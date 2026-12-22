@@ -10,7 +10,7 @@ PLUGIN = ROOT / "plugins" / "vibe"
 CANONICAL = PLUGIN / "canonical-skills"
 PORTABLE = PLUGIN / "skills"
 NAMES = ["brainstorm", "code", "tests"]
-VERSION = "0.5.0"
+VERSION = "0.5.1"
 DESCRIPTION = (
     "Explore designs, write simpler code with KISS, DRY, and YAGNI, "
     "and verify behavior with meaningful tests."

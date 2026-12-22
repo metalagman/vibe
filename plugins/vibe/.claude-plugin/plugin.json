@@ -1,6 +1,6 @@
 {
   "name": "vibe",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Explore designs, write simpler code with KISS, DRY, and YAGNI, and verify behavior with meaningful tests.",
   "author": {
     "name": "Alexey Samoylov"

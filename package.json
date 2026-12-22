@@ -1,6 +1,6 @@
 {
   "name": "@metalagman/vibe",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Vibe brainstorm, code and tests skills for coding agents.",
   "type": "module",
   "exports": "./integrations/opencode/index.js",
