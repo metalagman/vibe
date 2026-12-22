@@ -32,7 +32,7 @@ test("registers all bundled Vibe skills for OpenCode v2", async () => {
     const skillFile = resolve(`plugins/vibe/skills/${id}/SKILL.md`)
     const markdown = await readFile(skillFile, "utf8")
     const body = markdown.slice(markdown.indexOf("\n---\n") + 5)
-    assert.equal(registered[index].location, skillFile)
+    assert.equal(registered[index].path, skillFile)
     assert.equal(registered[index].content, body)
   }
 })

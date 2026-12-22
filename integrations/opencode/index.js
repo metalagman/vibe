@@ -23,7 +23,7 @@ export default {
         id: name,
         name: frontmatter(markdown, "name") ?? name,
         description: frontmatter(markdown, "description") ?? "",
-        location: fileURLToPath(url),
+        path: fileURLToPath(url),
         content: body(markdown),
       }
     }))
